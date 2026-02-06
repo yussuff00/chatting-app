@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "434897849062",
+    "project_id": "mychat-defbc",
+    "storage_bucket": "mychat-defbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434897849062:android:8bd81df1d17fb752900927",
+        "android_client_info": {
+          "package_name": "com.example.chatting"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "434897849062-43120bc4si35tgn5kjrd925rl1sll491.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.chatting",
+            "certificate_hash": "d102433fd4092a3a01e484fb85ed183c30de08c5"
+          }
+        },
+        {
+          "client_id": "434897849062-q39rl7dr0jtma4c13g213k2rjt6pf7qa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzv2tip7VeW1Flvd3bnaEacudLfHL6CS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "434897849062-kmbdu8fcr5jr47u2p2muoeiorucjeto1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "434897849062-2ebi5df062rhiol1noo1lif2fbfmv7ug.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chatting"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434897849062:android:3612164d4fe2ad6c900927",
+        "android_client_info": {
+          "package_name": "com.example.myproject"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "434897849062-q39rl7dr0jtma4c13g213k2rjt6pf7qa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzv2tip7VeW1Flvd3bnaEacudLfHL6CS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "434897849062-kmbdu8fcr5jr47u2p2muoeiorucjeto1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "434897849062-2ebi5df062rhiol1noo1lif2fbfmv7ug.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.chatting"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
